@@ -1,16 +1,4 @@
-Updated todo list
 
-I’m reviewing the repository files so I can summarize the project accurately.
-
-Read [](file:///workspaces/Num-com-final-Proj)
-
-Read [](file:///workspaces/Num-com-final-Proj/README.md)
-
-I’m inspecting the notebook and data files to pull out the main purpose and structure.
-
-Read [](file:///workspaces/Num-com-final-Proj/data/er_schedule_lp.csv)
-
-Read [](file:///workspaces/Num-com-final-Proj/main.ipynb#1-1), lines 1 to 260
 
 ## Project overview
 
