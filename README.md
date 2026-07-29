@@ -33,9 +33,4 @@ The notebook includes:
 - Visualizations of cost history and predicted-vs-actual severity
 - A scheduling optimization example using a sample of patients
 
-### In short
-This is essentially a small applied optimization project that shows how numerical methods can support:
-- triage/priority assessment, and
-- resource allocation in a hospital setting.
 
-If you want, I can also give you a more technical breakdown of the notebook cells or explain the math behind the optimization.
